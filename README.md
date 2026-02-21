@@ -1,6 +1,6 @@
 # Fintech AI Security Testing Framework
 
-## Professional API Security Testing Framework for Fintech Applications
+## API Security Testing Framework for Fintech Applications
 
 ## 1. What is this Project?
 
@@ -419,12 +419,8 @@ Core dependencies:
 - Review `tests/features/steps/*.py` for detection logic
 - Examine `config/config.yaml` for configuration options
 
-### License
-
-Educational and portfolio use.
-
 ### Author
 
-Created as a professional security testing framework demonstration.
+Created Fintech AI Security Testing Framework demonstration.
 
 <!-- cSpell:ignore Fintech fintech venv uvicorn IDOR fastapi scikit pentesting -->
