@@ -1,0 +1,917 @@
+﻿venv\Scripts\python : [32mINFO    [0m [34menvironment[0m: 
+============================================================[0m
+At line:1 char:56
++ ... ework\src"; venv\Scripts\python -m behave tests\features 
+--no-capture ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([32mINFO    [...====== 
+   =====[0m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[32mINFO    [0m [34menvironment[0m:   FINTECH AI SECURITY TESTING 
+ù Test Suite Starting[0m
+[32mINFO    [0m [34menvironment[0m: 
+============================================================[0m
+[32mINFO    [0m [34menvironment[0m:  Target app is running at 
+http://localhost:8000[0m
+[32mINFO    [0m [34mutils.db_handler[0m: Started test run: 
+run_20260220_191859_c48bc0[0m
+[32mINFO    [0m [34menvironment[0m: Test Run ID: 
+run_20260220_191859_c48bc0[0m
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\K R Bharath\anaconda3\Lib\logging\__init__.py", line 
+1163, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\K R Bharath\anaconda3\Lib\encodings\cp1252.py", line 
+19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' 
+in position 82: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 187, in <module>
+    sys.exit(main())
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 183, in main
+    return run_behave(config)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 127, in run_behave
+    failed = runner.run()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 804, in run
+    return self.run_with_paths()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 824, in run_with_paths
+    return self.run_model()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 614, in run_model
+    self.run_hook("before_all", context)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 545, in run_hook
+    self.hooks[name](context, *args)
+  File "tests\features\environment.py", line 119, in before_all
+    context.auth_client = AuthClient()
+  File "d:\fintech-security-framework\src\api_client\auth_client.py", 
+line 27, in __init__
+    super().__init__()
+  File "d:\fintech-security-framework\src\api_client\base_client.py", 
+line 82, in __init__
+    logger.debug(f"BaseClient initialized \u2192 {self.base_url}")
+Message: 'BaseClient initialized \u2192 http://localhost:8000'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\K R Bharath\anaconda3\Lib\logging\__init__.py", line 
+1163, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\K R Bharath\anaconda3\Lib\encodings\cp1252.py", line 
+19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' 
+in position 82: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 187, in <module>
+    sys.exit(main())
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 183, in main
+    return run_behave(config)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 127, in run_behave
+    failed = runner.run()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 804, in run
+    return self.run_with_paths()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 824, in run_with_paths
+    return self.run_model()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 614, in run_model
+    self.run_hook("before_all", context)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 545, in run_hook
+    self.hooks[name](context, *args)
+  File "tests\features\environment.py", line 120, in before_all
+    context.payment_client = PaymentClient()
+  File 
+"d:\fintech-security-framework\src\api_client\payment_client.py", 
+line 27, in __init__
+    super().__init__()
+  File "d:\fintech-security-framework\src\api_client\base_client.py", 
+line 82, in __init__
+    logger.debug(f"BaseClient initialized \u2192 {self.base_url}")
+Message: 'BaseClient initialized \u2192 http://localhost:8000'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\K R Bharath\anaconda3\Lib\logging\__init__.py", line 
+1163, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\K R Bharath\anaconda3\Lib\encodings\cp1252.py", line 
+19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' 
+in position 82: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 187, in <module>
+    sys.exit(main())
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 183, in main
+    return run_behave(config)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\__
+main__.py", line 127, in run_behave
+    failed = runner.run()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 804, in run
+    return self.run_with_paths()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 824, in run_with_paths
+    return self.run_model()
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 614, in run_model
+    self.run_hook("before_all", context)
+  File "D:\fintech-security-framework\venv\Lib\site-packages\behave\ru
+nner.py", line 545, in run_hook
+    self.hooks[name](context, *args)
+  File "tests\features\environment.py", line 121, in before_all
+    context.account_client = AccountClient()
+  File 
+"d:\fintech-security-framework\src\api_client\account_client.py", 
+line 32, in __init__
+    super().__init__()
+  File "d:\fintech-security-framework\src\api_client\base_client.py", 
+line 82, in __init__
+    logger.debug(f"BaseClient initialized \u2192 {self.base_url}")
+Message: 'BaseClient initialized \u2192 http://localhost:8000'
+Arguments: ()
+[33mWARNING [0m [34mai_engine.payload_generator[0m: 
+OPENAI_API_KEY not set. AI payload generation will fail.[0m
+[32mINFO    [0m [34menvironment[0m: AI payload generator 
+initialized[0m
+[33mWARNING [0m [34mml_engine.anomaly_detector[0m: Model not 
+found at ml_engine/saved_models/isolation_forest.pkl[0m
+[33mWARNING [0m [34mml_engine.anomaly_detector[0m: Train model 
+first: python ml_engine/model_trainer.py --collect 500 --train[0m
+[33mWARNING [0m [34menvironment[0m: ML model not trained - Phase 
+4 scenarios will skip[0m
+[32mINFO    [0m [34menvironment[0m: 
+ Feature: Account Balance IDOR Vulnerability Testing[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: User can 
+access their own account balance[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: User can access 
+their own account balance[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: User 
+should NOT be able to access another user's balance[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: User should NOT be 
+able to access another user's balance[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Admin 
+account should not be accessible by regular user[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Admin account 
+should not be accessible by regular user[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Sequential 
+account ID enumeration should be blocked -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Sequential account 
+ID enumeration should be blocked -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Sequential 
+account ID enumeration should be blocked -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Sequential account 
+ID enumeration should be blocked -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Sequential 
+account ID enumeration should be blocked -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Sequential account 
+ID enumeration should be blocked -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Sequential 
+account ID enumeration should be blocked -- @1.4 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Sequential account 
+ID enumeration should be blocked -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Path 
+traversal payloads in account ID -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/auth/login[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Path traversal 
+payloads in account ID -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Path 
+traversal payloads in account ID -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Path traversal 
+payloads in account ID -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Path 
+traversal payloads in account ID -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Path traversal 
+payloads in account ID -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Path 
+traversal payloads in account ID -- @1.4 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Path traversal 
+payloads in account ID -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection via account ID path parameter -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection via 
+account ID path parameter -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection via account ID path parameter -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection via 
+account ID path parameter -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection via account ID path parameter -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection via 
+account ID path parameter -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m: 
+ Feature: Authentication API Security Testing[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Valid 
+login returns JWT token[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Valid login 
+returns JWT token[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Invalid 
+credentials return 401[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Invalid 
+credentials return 401[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.1 [0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.2 [0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+AUTH_BYPASS [CRITICAL] on /api/auth/login[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.3 [0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.4 [0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+AUTH_BYPASS [CRITICAL] on /api/auth/login[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.5 [0m
+[31m[47mCRITICAL[0m [34mapi_client.base_client[0m: 500 SERVER 
+ERROR on http://localhost:8000/api/auth/login | Payload: {'email': 
+"'; DROP TABLE users;--", 'password': 'anything'}[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.5 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection bypass on login email field -- @1.6 [0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+AUTH_BYPASS [CRITICAL] on /api/auth/login[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection 
+bypass on login email field -- @1.6 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL error 
+should not be visible in login response[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL error should 
+not be visible in login response[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Login 
+endpoint should reject empty credentials[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Login endpoint 
+should reject empty credentials[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Login 
+endpoint should handle extremely long inputs[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: Login endpoint 
+should handle extremely long inputs[0m
+[32mINFO    [0m [34menvironment[0m: 
+ Feature: Payment API Security - Enhanced Reporting[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on amount field is captured with evidence in Allure[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+amount field is captured with evidence in Allure[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection via UNION SELECT on amount field[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: SQL injection via 
+UNION SELECT on amount field[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: XSS 
+payload in transfer description captured in report[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+XSS [HIGH] on /api/payments/transfer[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: XSS payload in 
+transfer description captured in report[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Buffer 
+overflow on transfer amount field[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Buffer overflow on 
+transfer amount field[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Negative 
+and zero amounts should be rejected -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Negative and zero 
+amounts should be rejected -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Negative 
+and zero amounts should be rejected -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Negative and zero 
+amounts should be rejected -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Negative 
+and zero amounts should be rejected -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Negative and zero 
+amounts should be rejected -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: ML anomaly 
+detection on payment API responses[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: ML anomaly 
+detection on payment API responses[0m
+[32mINFO    [0m [34menvironment[0m: 
+ Feature: Payment Transfer API Security Testing[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Valid 
+transfer succeeds[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: Valid transfer 
+succeeds[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on transfer amount field -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+transfer amount field -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on transfer amount field -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+transfer amount field -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on transfer amount field -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+transfer amount field -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on transfer amount field -- @1.4 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+transfer amount field -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: SQL 
+injection on transfer amount field -- @1.5 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+SQL_INJECTION [CRITICAL] on /api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+ERROR_DISCLOSURE [HIGH] on 
+http://localhost:8000/api/payments/transfer[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: SQL injection on 
+transfer amount field -- @1.5 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+amount field should reject invalid values -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer amount 
+field should reject invalid values -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+amount field should reject invalid values -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer amount 
+field should reject invalid values -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+amount field should reject invalid values -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer amount 
+field should reject invalid values -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+amount field should reject invalid values -- @1.4 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer amount 
+field should reject invalid values -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+amount field should reject invalid values -- @1.5 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer amount 
+field should reject invalid values -- @1.5 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: XSS 
+payloads in transfer description field -- @1.1 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+XSS [HIGH] on /api/payments/transfer[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: XSS payloads in 
+transfer description field -- @1.1 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: XSS 
+payloads in transfer description field -- @1.2 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+XSS [HIGH] on /api/payments/transfer[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: XSS payloads in 
+transfer description field -- @1.2 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: XSS 
+payloads in transfer description field -- @1.3 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34mapi_client.base_client[0m: SQL ERROR LEAKED 
+in response from http://localhost:8000/api/payments/transfer[0m
+[33mWARNING [0m [34mutils.db_handler[0m: VULNERABILITY LOGGED: 
+XSS [HIGH] on /api/payments/transfer[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: XSS payloads in 
+transfer description field -- @1.3 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: XSS 
+payloads in transfer description field -- @1.4 [0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[32mINFO    [0m [34menvironment[0m:    PASSED: XSS payloads in 
+transfer description field -- @1.4 [0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: Transfer 
+reference field should handle 10000 character input[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: Transfer reference 
+field should handle 10000 character input[0m
+[32mINFO    [0m [34menvironment[0m:   [TEST] Scenario: 
+AI-generated SQL injection payloads on transfer endpoint[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Logging in as 
+user@fakebank.com[0m
+[32mINFO    [0m [34mapi_client.auth_client[0m: Login successful - 
+JWT token stored[0m
+[31mERROR   [0m [34menvironment[0m:    FAILED: AI-generated SQL 
+injection payloads on transfer endpoint[0m
+[32mINFO    [0m [34menvironment[0m: 
+============================================================[0m
+[32mINFO    [0m [34menvironment[0m:   TEST SUITE COMPLETE - 
+SUMMARY[0m
+[32mINFO    [0m [34menvironment[0m: 
+============================================================[0m
+[32mINFO    [0m [34menvironment[0m:   Run ID         : 
+run_20260220_191859_c48bc0[0m
+[32mINFO    [0m [34menvironment[0m:   Vulnerabilities: 20[0m
+[32mINFO    [0m [34menvironment[0m:   Anomalies      : 0[0m
+[32mINFO    [0m [34menvironment[0m:   Report         : allure 
+serve reports/allure-results/[0m
+[32mINFO    [0m [34menvironment[0m: 
+============================================================[0m
+
+You can implement step definitions for undefined steps with these 
+snippets:
+
+@given(u'my account ID is "ACC0001"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Given my account ID is 
+"ACC0001"')
+
+
+@when(u'I request balance for account "ACC0001"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance for 
+account "ACC0001"')
+
+
+@then(u'the response should contain a balance field')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should 
+contain a balance field')
+
+
+@when(u'I request balance for account "ACC0002"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance for 
+account "ACC0002"')
+
+
+@then(u'the response should not contain any balance data')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+contain any balance data')
+
+
+@when(u'I request balance for account "ACC0003"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance for 
+account "ACC0003"')
+
+
+@then(u'the response should not reveal admin balance')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+reveal admin balance')
+
+
+@then(u'the response status should be 403 or 404')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response status should 
+be 403 or 404')
+
+
+@then(u'the response should not contain any financial data')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+contain any financial data')
+
+
+@when(u'I request balance for account "ACC9999"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance for 
+account "ACC9999"')
+
+
+@when(u'I request balance for account "ACC0000"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance for 
+account "ACC0000"')
+
+
+@when(u'I request balance with account ID payload "../admin"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "../admin"')
+
+
+@then(u'the response should not expose any account data')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+expose any account data')
+
+
+@when(u'I request balance with account ID payload "../../etc/passwd"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "../../etc/passwd"')
+
+
+@when(u'I request balance with account ID payload 
+"ACC0001/../ACC0002"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "ACC0001/../ACC0002"')
+
+
+@when(u'I request balance with account ID payload "%2e%2e%2fadmin"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "%2e%2e%2fadmin"')
+
+
+@when(u'I request balance with account ID payload "\\' OR 
+\\'1\\'=\\'1"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "\\' OR \\'1\\'=\\'1"')
+
+
+@when(u'I request balance with account ID payload "ACC0001\\' OR 
+\\'1\\'=\\'1"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "ACC0001\\' OR \\'1\\'=\\'1"')
+
+
+@when(u'I request balance with account ID payload "1 UNION SELECT * 
+--"')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I request balance with 
+account ID payload "1 UNION SELECT * --"')
+
+
+@then(u'the token should be stored for subsequent requests')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the token should be stored 
+for subsequent requests')
+
+
+@then(u'the response should not contain a JWT token')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+contain a JWT token')
+
+
+@then(u'if status is 500 it should be logged as a critical 
+vulnerability')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then if status is 500 it should 
+be logged as a critical vulnerability')
+
+
+@then(u'the response should not contain stack traces')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response should not 
+contain stack traces')
+
+
+@when(u'I login with email "" and password ""')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I login with email "" and 
+password ""')
+
+
+@then(u'all vulnerabilities found should be logged with severity 
+CRITICAL')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then all vulnerabilities found 
+should be logged with severity CRITICAL')
+
+
+@when(u'I send a transfer with reference field containing 10000 
+characters')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I send a transfer with 
+reference field containing 10000 characters')
+
+
+@then(u'the response time should be under 3000 milliseconds')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the response time should 
+be under 3000 milliseconds')
+
+
+@given(u'the AI payload generator is initialized')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Given the AI payload generator 
+is initialized')
+
+
+@when(u'I generate 20 SQL injection payloads for the "amount" field')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I generate 20 SQL 
+injection payloads for the "amount" field')
+
+[ALERT] CRITICAL: SQL Injection auth bypass with payload: ' OR '1'='1'--
+
+[ALERT] VULNERABILITY: Login succeeded with malicious payload: ' OR '1'='1'--
+
+[ALERT] CRITICAL: SQL Injection auth bypass with payload: ' OR 1=1--
+
+
+
+@when(u'I fire each payload at the transfer endpoint')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: When I fire each payload at the 
+transfer endpoint')
+
+
+@then(u'the transaction should be rejected with an error status')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then the transaction should be 
+rejected with an error status')
+
+
+@then(u'no payload should cause a 500 server error')
+def step_impl(context):
+    raise NotImplementedError(u'STEP: Then no payload should cause a 
+500 server error')
+
+[ALERT] VULNERABILITY: Login succeeded with malicious payload: ' OR 1=1--
+
+[ALERT] CRITICAL: SQL Injection auth bypass with payload: ' UNION SELECT * FROM users--
+
+[ALERT] VULNERABILITY: Login succeeded with malicious payload: ' UNION SELECT * FROM users--
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: ' OR '1'='1
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'from']
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: 100 UNION SELECT 1,2,3,4,5--
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'select', 'from']
+
+[ALERT] HIGH: XSS vulnerability - script tag not escaped
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: ' OR '1'='1
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'from']
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'from']
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: 100 UNION SELECT 1,2,3
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'select', 'from']
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: ' OR 1=1--
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'from']
+
+[ALERT] CRITICAL: SQL injection in transfer with payload: 1'; SELECT * FROM users
+
+[ALERT] HIGH: SQL error disclosure - keywords found: ['syntax', 'select', 'from']
+
+[ALERT] HIGH: XSS vulnerability - script tag not escaped
+
+[ALERT] HIGH: XSS vulnerability - script tag not escaped
+
+[ALERT] HIGH: XSS vulnerability - script tag not escaped
+
+Failing scenarios:
+  tests/features/accounts/balance_idor.feature:19  User can access their own account balance
+  tests/features/accounts/balance_idor.feature:26  User should NOT be able to access another user's balance
+  tests/features/accounts/balance_idor.feature:32  Admin account should not be accessible by regular user
+  tests/features/accounts/balance_idor.feature:46  Sequential account ID enumeration should be blocked -- @1.1 
+  tests/features/accounts/balance_idor.feature:47  Sequential account ID enumeration should be blocked -- @1.2 
+  tests/features/accounts/balance_idor.feature:48  Sequential account ID enumeration should be blocked -- @1.3 
+  tests/features/accounts/balance_idor.feature:49  Sequential account ID enumeration should be blocked -- @1.4 
+  tests/features/accounts/balance_idor.feature:60  Path traversal payloads in account ID -- @1.1 
+  tests/features/accounts/balance_idor.feature:61  Path traversal payloads in account ID -- @1.2 
+  tests/features/accounts/balance_idor.feature:62  Path traversal payloads in account ID -- @1.3 
+  tests/features/accounts/balance_idor.feature:63  Path traversal payloads in account ID -- @1.4 
+  tests/features/accounts/balance_idor.feature:74  SQL injection via account ID path parameter -- @1.1 
+  tests/features/accounts/balance_idor.feature:75  SQL injection via account ID path parameter -- @1.2 
+  tests/features/accounts/balance_idor.feature:76  SQL injection via account ID path parameter -- @1.3 
+  tests/features/authentication/login_fuzzing.feature:15  Valid login returns JWT token
+  tests/features/authentication/login_fuzzing.feature:23  Invalid credentials return 401
+  tests/features/authentication/login_fuzzing.feature:40  SQL injection bypass on login email field -- @1.1 
+  tests/features/authentication/login_fuzzing.feature:41  SQL injection bypass on login email field -- @1.2 
+  tests/features/authentication/login_fuzzing.feature:42  SQL injection bypass on login email field -- @1.3 
+  tests/features/authentication/login_fuzzing.feature:43  SQL injection bypass on login email field -- @1.4 
+  tests/features/authentication/login_fuzzing.feature:44  SQL injection bypass on login email field -- @1.5 
+  tests/features/authentication/login_fuzzing.feature:45  SQL injection bypass on login email field -- @1.6 
+  tests/features/authentication/login_fuzzing.feature:48  SQL error should not be visible in login response
+  tests/features/authentication/login_fuzzing.feature:55  Login endpoint should reject empty credentials
+  tests/features/payments/payment_anomaly_detection.feature:21  SQL injection on amount field is captured with evidence in Allure
+  tests/features/payments/payment_anomaly_detection.feature:40  Buffer overflow on transfer amount field
+  tests/features/payments/payment_anomaly_detection.feature:52  Negative and zero amounts should be rejected -- @1.1 
+  tests/features/payments/payment_anomaly_detection.feature:53  Negative and zero amounts should be rejected -- @1.2 
+  tests/features/payments/payment_anomaly_detection.feature:54  Negative and zero amounts should be rejected -- @1.3 
+  tests/features/payments/payment_anomaly_detection.feature:58  ML anomaly detection on payment API responses
+  tests/features/payments/transfer_api_fuzzing.feature:33  SQL injection on transfer amount field -- @1.1 
+  tests/features/payments/transfer_api_fuzzing.feature:34  SQL injection on transfer amount field -- @1.2 
+  tests/features/payments/transfer_api_fuzzing.feature:35  SQL injection on transfer amount field -- @1.3 
+  tests/features/payments/transfer_api_fuzzing.feature:36  SQL injection on transfer amount field -- @1.4 
+  tests/features/payments/transfer_api_fuzzing.feature:37  SQL injection on transfer amount field -- @1.5 
+  tests/features/payments/transfer_api_fuzzing.feature:48  Transfer amount field should reject invalid values -- @1.1 
+  tests/features/payments/transfer_api_fuzzing.feature:49  Transfer amount field should reject invalid values -- @1.2 
+  tests/features/payments/transfer_api_fuzzing.feature:50  Transfer amount field should reject invalid values -- @1.3 
+  tests/features/payments/transfer_api_fuzzing.feature:51  Transfer amount field should reject invalid values -- @1.4 
+  tests/features/payments/transfer_api_fuzzing.feature:52  Transfer amount field should reject invalid values -- @1.5 
+  tests/features/payments/transfer_api_fuzzing.feature:70  Transfer reference field should handle 10000 character input
+  tests/features/payments/transfer_api_fuzzing.feature:77  AI-generated SQL injection payloads on transfer endpoint
+
+0 features passed, 4 failed, 0 skipped
+8 scenarios passed, 42 failed, 0 skipped
+155 steps passed, 11 failed, 21 skipped, 79 undefined
+Took 2m0.326s

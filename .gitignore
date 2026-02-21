@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data
+data/database/*.db
+data/baseline/*.json
+data/test_results/*.log
+
+# Reports
+reports/allure-results/*.json
+reports/allure-results/*.txt
+reports/allure-report/*
+!reports/allure-results/categories.json
+
+# AI Engine
+ai_engine/payload_cache/*.json
+
+# ML Engine
+ml_engine/saved_models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db

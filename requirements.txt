@@ -1,0 +1,31 @@
+# Core Testing Framework
+behave==1.2.6
+PyHamcrest==2.1.0
+requests==2.31.0
+httpx==0.27.0
+
+# Target Application
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# Reporting
+allure-behave==2.13.2
+behave-html-formatter==0.9.10
+jinja2==3.1.4
+
+# AI Engine (Phase 3)
+openai==1.35.0
+
+# ML Engine (Phase 4)
+scikit-learn==1.5.0
+numpy==1.26.4
+pandas==2.2.2
+joblib==1.4.2
+
+# Infrastructure
+pyyaml==6.0.1
+python-dotenv==1.0.1
+colorlog==6.8.2

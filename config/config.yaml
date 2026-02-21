@@ -1,0 +1,72 @@
+# Fintech Security Testing Framework - Configuration
+# Single source of truth for all settings
+
+# Active target application
+active_target: fake_bank
+
+# Test execution settings
+test:
+  timeout_seconds: 30
+
+# API Endpoints
+endpoints:
+  login: "/api/auth/login"
+  register: "/api/auth/register"
+  reset_password: "/api/auth/reset-password"
+  transfer: "/api/payments/transfer"
+  transactions: "/api/payments/transactions"
+  card_validate: "/api/payments/card-validate"
+  balance: "/api/account/{account_id}/balance"
+
+# Target applications
+target:
+  fake_bank:
+    name: "Fake Bank API"
+    base_url: "http://localhost:8000"
+    description: "Deliberately vulnerable banking API for testing"
+  
+  juice_shop:
+    name: "OWASP Juice Shop"
+    base_url: "http://localhost:3000"
+    description: "OWASP vulnerable web application"
+
+# Storage paths
+storage:
+  database_path: "data/database/findings.db"
+  baseline_path: "data/baseline/baseline_responses.json"
+  test_results: "data/test_results"
+
+# Reporting configuration
+reports:
+  allure_results: "reports/allure-results"
+  allure_report: "reports/allure-report"
+  html_report_path: "reports/allure-report"
+
+# AI Engine configuration (Phase 3)
+ai_engine:
+  model: "gpt-4o-mini"
+  max_tokens: 2000
+  cache_path: "ai_engine/payload_cache"
+  enabled: true
+
+# ML Engine configuration (Phase 4)
+ml_engine:
+  model_path: "ml_engine/saved_models/isolation_forest.pkl"
+  scaler_path: "ml_engine/saved_models/scaler.pkl"
+  contamination: 0.05
+  anomaly_threshold: -0.1
+  enabled: true
+
+# Test credentials (for fake bank)
+test_users:
+  - email: "user@fakebank.com"
+    password: "password123"
+    account_id: "ACC0001"
+  
+  - email: "victim@fakebank.com"
+    password: "password456"
+    account_id: "ACC0002"
+  
+  - email: "admin@fakebank.com"
+    password: "admin123"
+    account_id: "ACC0003"
